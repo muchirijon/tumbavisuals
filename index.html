@@ -313,6 +313,129 @@
   }
   .work-cta{margin-top:38px;}
 
+  .work-category{margin-top:56px;}
+  .work-category:first-of-type{margin-top:10px;}
+  .category-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+  }
+  .category-num{
+    font-family:var(--mono);
+    color:var(--rust);
+    font-size:13px;
+  }
+  .category-title{
+    font-family:var(--head);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    font-size:clamp(18px,2.4vw,22px);
+    color:var(--cream);
+  }
+  .category-quote{
+    font-style:italic;
+    color:var(--cream-dim);
+    font-size:14.5px;
+    max-width:640px;
+    margin:14px 0 6px;
+    padding-left:16px;
+    border-left:2px solid var(--olive);
+  }
+  .proj-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:24px;
+    padding:22px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .proj-row:first-of-type{border-top:1px solid var(--line);margin-top:22px;}
+  .proj-main{flex:1;min-width:0;}
+  .proj-title{
+    font-family:var(--head);
+    font-weight:600;
+    text-transform:uppercase;
+    font-size:16.5px;
+    color:var(--cream);
+  }
+  .proj-meta{
+    font-family:var(--mono);
+    font-size:10.5px;
+    letter-spacing:0.08em;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-top:5px;
+  }
+  .proj-desc{
+    color:var(--cream-dim);
+    font-size:13.8px;
+    max-width:520px;
+    margin-top:9px;
+  }
+  .proj-watch{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.06em;
+    color:var(--cream-dim);
+    border:1px solid var(--line);
+    padding:9px 16px;
+    border-radius:4px;
+    white-space:nowrap;
+    flex-shrink:0;
+    transition:all 0.15s ease;
+  }
+  .proj-watch:hover{color:var(--gold);border-color:var(--gold);}
+  @media (max-width:640px){
+    .proj-row{flex-direction:column;}
+  }
+
+  /* ---------- How I Work ---------- */
+  .how{border-top:1px solid var(--line);}
+  .workflow-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:28px;
+    margin-top:12px;
+  }
+  .workflow-item .k{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--rust);
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    margin-bottom:8px;
+  }
+  .workflow-item h4{
+    font-family:var(--head);
+    font-size:14.5px;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    color:var(--cream);
+    margin-bottom:6px;
+  }
+  .workflow-item p{
+    color:var(--cream-dim);
+    font-size:13.5px;
+  }
+  .tools-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:44px;
+    padding-top:32px;
+    border-top:1px solid var(--line);
+  }
+  .tool-chip{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.04em;
+    color:var(--cream-dim);
+    border:1px solid var(--line);
+    padding:8px 14px;
+    border-radius:999px;
+  }
+
   /* ---------- Contact ---------- */
   .contact{
     border-top:1px solid var(--line);
@@ -409,7 +532,7 @@
       <p class="subhead">TumbaVisuals is behind the lens for Kenya's sports broadcasts, live events, and brand films — telling African stories with a producer's eye and an engineer's precision.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://wa.me/254701473452" target="_blank" rel="noopener">Book via WhatsApp</a>
-        <a class="btn btn-outline" href="https://four-flight-22b.notion.site/Video-Editing-Portfolio-The-Storytelling-Superpower-eed4455507804717a321eb73f49585f0" target="_blank" rel="noopener">View Portfolio</a>
+        <a class="btn btn-outline" href="#work">See The Work</a>
       </div>
     </div>
     <div class="ticker" aria-hidden="true">
@@ -482,35 +605,153 @@
   </section>
 
   <!-- FEATURED WORK -->
-  <section class="work">
+  <section class="work" id="work">
     <div class="wrap">
       <div class="section-label">Selected Work</div>
       <h2>Featured Projects</h2>
-      <div class="work-list">
-        <div class="work-item">
-          <div>
-            <div class="work-title">Spade Men</div>
-            <div class="work-desc">A verité documentary short — unscripted, observational storytelling.</div>
-          </div>
-          <div class="work-tag">Documentary</div>
+
+      <!-- Category 01 -->
+      <div class="work-category">
+        <div class="category-head">
+          <span class="category-num">01</span>
+          <span class="category-title">Sports &amp; Performance</span>
         </div>
-        <div class="work-item">
-          <div>
-            <div class="work-title">Avocado Value Chain</div>
-            <div class="work-desc">A commercial film tracing product and process from farm to market.</div>
+        <p class="category-quote">Capturing the electricity of competition — the split-second decisions, the raw effort, the triumph and defeat that make sports universally human.</p>
+
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">Coaching Insights: Narrative Character Study</div>
+            <div class="proj-meta">True Talents of Africa Football Academy · 9-min Documentary</div>
+            <p class="proj-desc">A young coach's leadership philosophy, told through interview and match footage that proves the theory on the pitch.</p>
           </div>
-          <div class="work-tag">Commercial</div>
+          <a class="proj-watch" href="https://youtu.be/e3zoc7x7Ug8" target="_blank" rel="noopener">Watch ↗</a>
         </div>
-        <div class="work-item">
-          <div>
-            <div class="work-title">Pitboard F1</div>
-            <div class="work-desc">Kenya's F1 community channel — founded and produced by Tumba.</div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">Street Basketball Nairobi: Tactical Breakdown</div>
+            <div class="proj-meta">Community Sports · 9-min Technical Breakdown</div>
+            <p class="proj-desc">Raw community game footage turned into a tactical masterclass, using freeze-frames and live sideline coaching audio.</p>
           </div>
-          <div class="work-tag">Sports Media</div>
+          <a class="proj-watch" href="https://youtu.be/WvItCB7fnIA" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">Umoja 2 Highlights</div>
+            <div class="proj-meta">Community Court Re-opening · 3-min Highlight Reel</div>
+            <p class="proj-desc">Comedic scripted internal monologues synced to fast-paced cuts — the best-performing video in the catalog.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/gy_TSrppBSc" target="_blank" rel="noopener">Watch ↗</a>
         </div>
       </div>
+
+      <!-- Category 02 -->
+      <div class="work-category">
+        <div class="category-head">
+          <span class="category-num">02</span>
+          <span class="category-title">Human Interest &amp; Documentary</span>
+        </div>
+        <p class="category-quote">The quieter stories — deeply reported, carefully observed, and edited with pacing that respects the subject.</p>
+
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">The Kariokor Shoe Industry</div>
+            <div class="proj-meta">Community Artisans, Nairobi · 5-min Documentary Short</div>
+            <p class="proj-desc">Following a single sandal's creation across Kariokor Market — the organized craft hidden inside the chaos.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/-x77rai2vCg" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">Spade Men: Life on the Eastern Bypass</div>
+            <div class="proj-meta">Verité Portrait · 10-min</div>
+            <p class="proj-desc">A study of the self-organized "number system" sand-offloaders use to secure work along the Eastern Bypass.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/ZlYk--QJGS4" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">A Century of Life</div>
+            <div class="proj-meta">Human Interest Feature · 16-min</div>
+            <p class="proj-desc">A slow-paced portrait of a community's 100th-birthday celebration, built around small generational moments.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/ckHXEfgHij0" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+      </div>
+
+      <!-- Category 03 -->
+      <div class="work-category">
+        <div class="category-head">
+          <span class="category-num">03</span>
+          <span class="category-title">Commercial Strategy</span>
+        </div>
+        <p class="category-quote">Where story meets business objective — commercials and branded content that don't just look good, they convert.</p>
+
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">From Farm to Export: The Avocado Value Chain</div>
+            <div class="proj-meta">Fresh Products EPZ Limited · Corporate B2B Documentary</div>
+            <p class="proj-desc">Tracing the export process from orchard to packhouse to build global buyer trust in quality control.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/6KfXSxBWBXc" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">South C Bypass: Selling the View</div>
+            <div class="proj-meta">Real Estate Development · Conversion Video</div>
+            <p class="proj-desc">Reframing a construction site as a lifestyle investment, pairing engineering footage with National Park views.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/V-xRjzOqY_k" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+        <div class="proj-row">
+          <div class="proj-main">
+            <div class="proj-title">Miami GP Watch Party</div>
+            <div class="proj-meta">Pitboard Discussions x Red Bull Kenya · Sponsor Integration</div>
+            <p class="proj-desc">High-stakes F1 race energy leading naturally into a sponsor product moment for Red Bull Kenya.</p>
+          </div>
+          <a class="proj-watch" href="https://youtu.be/KcUB0IAZYnI" target="_blank" rel="noopener">Watch ↗</a>
+        </div>
+      </div>
+
       <div class="work-cta">
-        <a class="btn btn-outline" href="https://four-flight-22b.notion.site/Video-Editing-Portfolio-The-Storytelling-Superpower-eed4455507804717a321eb73f49585f0" target="_blank" rel="noopener">See Full Portfolio →</a>
+        <a class="btn btn-outline" href="https://www.youtube.com/@TumbaVisuals/playlists" target="_blank" rel="noopener">Full Showreel on YouTube →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW I WORK -->
+  <section class="how">
+    <div class="wrap">
+      <div class="section-label">Process</div>
+      <h2>The Editor Behind the Work</h2>
+      <div class="workflow-grid">
+        <div class="workflow-item">
+          <div class="k">Step One</div>
+          <h4>Narrative Extraction</h4>
+          <p>Finds the story's spine with a heavy offline edit before touching aesthetics, so it holds up even without music.</p>
+        </div>
+        <div class="workflow-item">
+          <div class="k">Step Two</div>
+          <h4>Rhythmic Storytelling</h4>
+          <p>Treats the edit like a musical composition, using tempo and syncopation to drive engagement.</p>
+        </div>
+        <div class="workflow-item">
+          <div class="k">Step Three</div>
+          <h4>Iterative Refinement</h4>
+          <p>Structured milestones from assembly to picture lock, with clear creative rationale at each stage.</p>
+        </div>
+        <div class="workflow-item">
+          <div class="k">Step Four</div>
+          <h4>Technical Optimization</h4>
+          <p>Builds custom tools, like FCPXML integrations, to speed up high-volume, complex projects.</p>
+        </div>
+      </div>
+      <div class="tools-row">
+        <span class="tool-chip">DaVinci Resolve</span>
+        <span class="tool-chip">Adobe Premiere Pro</span>
+        <span class="tool-chip">Fairlight Audio</span>
+        <span class="tool-chip">Zoom H6essential</span>
+        <span class="tool-chip">FCPXML Workflows</span>
+        <span class="tool-chip">Proxy Pipelines</span>
       </div>
     </div>
   </section>
@@ -527,7 +768,8 @@
       <div class="social-row">
         <a href="https://instagram.com/tumbavisuals" target="_blank" rel="noopener">Instagram — @tumbavisuals</a>
         <a href="https://youtube.com/@tumbavisuals" target="_blank" rel="noopener">YouTube — @tumbavisuals</a>
-        <a href="https://four-flight-22b.notion.site/Video-Editing-Portfolio-The-Storytelling-Superpower-eed4455507804717a321eb73f49585f0" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://www.linkedin.com/in/john-muchiri-13147a14b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:johnmuchiri05@gmail.com">johnmuchiri05@gmail.com</a>
       </div>
     </div>
   </section>
